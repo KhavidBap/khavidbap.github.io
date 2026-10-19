@@ -52,7 +52,7 @@ export const navBarConfig: NavBarConfig = {
 export const profileConfig: ProfileConfig = {
 	avatar: "assets/images/avatar.png",
 	name: "Khavid",
-	bio: "Computer Science VGU'26, interested in Blue team Cybersecurity",
+	bio: "Computer Science student, interested in Blue team Cybersecurity and Data Engineering",
 	links: [
 		{
 			name: "Facebook",

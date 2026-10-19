@@ -2,7 +2,7 @@
 title: (VN) TryHackMe - Reversing ELF
 published: 2025-11-18
 description: 'Writeup cho tất cả các task trong room "Reversing ELF" trên platform TryHackMe.'
-image: ''
+image: 'reverself.jpg'
 tags: [Vietnamese, Reverse engineering]
 category: 'TryHackMe'
 draft: false 

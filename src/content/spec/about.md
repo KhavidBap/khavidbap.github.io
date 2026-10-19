@@ -3,9 +3,13 @@ Hello everyone! (。・∀・)ノ
 
 My name is **Ngo Duc Minh Khoa**, you can call me **Khoa** or **Khavid** or **Bắp**. 
 
-4th-year Computer Science `@Vietnamese-German University`. Head of Technical team [`@VGU Cypher`](https://www.facebook.com/vgu.cypher).
+Computer Science student `@Vietnamese-German University`. Data Engineer `@FPT Software`.
 
-Interested in Forensics, OSINT and Reverse engineering. Mainly play with [`#MogamiShizuka`](https://ctftime.org/team/282871) and [`VGU_Cypher`](https://ctftime.org/team/363979).
+Former head of Technical team [`@VGU Cypher`](https://www.facebook.com/vgu.cypher).
+
+Interested in Forensics, OSINT and Reverse engineering. 
+
+Mainly play for [`#MogamiShizuka`](https://ctftime.org/team/282871) (and [`VGU_Cypher`](https://ctftime.org/team/363979)).
 
 ::github{repo="KhavidBap/KhavidBap"}
 
