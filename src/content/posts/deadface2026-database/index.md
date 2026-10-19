@@ -2,7 +2,7 @@
 title: (EN) Deadface CTF 2026 - Database
 published: 2026-10-18
 description: 'Writeup for all solved Database challenge in Deadface CTF 2026 by #MogamiShizuka'
-image: 'logo_deadface_ctf_2026.png'
+image: 'logo_deadface.png'
 tags: [English, Database]
 category: 'Writeup'
 draft: false 
